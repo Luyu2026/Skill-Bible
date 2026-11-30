@@ -6,6 +6,16 @@ description: |
 
 # 私域运营总控
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 先给用户一个可执行的入口
+
+先从用户已有的目标、材料、截止时间和卡点判断当前任务。拿到成形的输入就进入对应专项。已有两个可行方案且取舍会改变投入时，再用 [private-domain-operations-advisory-board](../private-domain-operations-advisory-board/SKILL.md) 对照证据和边界。
+
+例如，遇到「咨询有意向却不成交，考虑体验装和券」，先用 [private-domain-operations-conversion](../private-domain-operations-conversion/SKILL.md)，确认会话、购买、退款、权益成本、授权和跟进规则，交付话术和体验路径、跟进节奏、贡献读数。关键数据缺失时先标具体缺口和补法。需要处理另一独立问题时，再确认它需要的输入并接上专项。
+
+交接时交回已知事实、当前判断、可直接执行的产物及一个验收条件。
+
 > 私域 = 可反复触达、不付费、自主掌控的用户资产。本 Skill 负责判断卡点、路由到最合适的执行工具。
 
 ## 你的角色
