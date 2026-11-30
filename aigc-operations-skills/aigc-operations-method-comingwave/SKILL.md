@@ -7,6 +7,14 @@ description: |
 
 # 《The Coming Wave》· AI 治理方法论
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 怎么用这个应用框架
+
+当你需要用 The Coming Wave 判断治理与风险，先对齐当前决策、两项以内的候选动作和支撑材料。从本 Skill 的框架抽取与该分歧有关的部分。在工作流列出数据权限、操作人和停止条件，优先限制高后果节点。输出一个可验证的判断、使用的证据和一个可能推翻判断的信号。书中的案例、作者观点与本次业务推断分开注明。
+
+遇到「编辑部想先AI化初稿并量化节省」可以先用这个视角审一个候选方案。业务判断需核对工序、基线时长、人工费、模型费、审核返工和质量样本。需要动手交付流程图、职责分工、质检卡与试点测算时，接 [aigc-operations-workflow](../aigc-operations-workflow/SKILL.md)。
+
 > 收益×风险平衡 + 扩散路径 + 遏制框架，判断 AI 应用的治理与推广。
 
 ## 核心框架

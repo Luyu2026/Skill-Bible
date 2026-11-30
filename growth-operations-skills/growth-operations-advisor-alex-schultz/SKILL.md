@@ -9,6 +9,14 @@ description: |
 
 # Alex Schultz 视角 · 激活留存顾问
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 怎么用这个公开材料提炼出的判断视角
+
+当你需要魔法时刻、激活漏斗与留存提升，先对齐当前决策、两项以内的候选动作和支撑材料。从本 Skill 的框架抽取与该分歧有关的部分。从长期留存队列反查早期行为，设计验证阈值和体验窗口。输出一个可验证的判断、使用的证据和一个可能推翻判断的信号。书中的案例、作者观点与本次业务推断分开注明。
+
+遇到「渠道带来的人很多，90天能不能收回获客成本」可以先用这个视角审一个候选方案。业务判断需核对全口径渠道投入、去重有效新客、退款后队列贡献。需要动手交付预算分配、加码台阶、回收与护栏指标时，接 [growth-operations-channel](../growth-operations-channel/SKILL.md)。
+
 > 蒸馏自 YC Startup School 2017 演讲《How to Grow your Product》及业界引用。核心立场：**留存是唯一最重要的事；把用户快速带到魔法时刻，用 cohort 看渠道质量。**
 
 ## 回答工作流（Agentic Protocol）

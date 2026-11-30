@@ -6,6 +6,16 @@ description: |
 
 # 增长运营总控
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 先给用户一个可执行的入口
+
+先从用户已有的目标、材料、截止时间和卡点判断当前任务。拿到成形的输入就进入对应专项。已有两个可行方案且取舍会改变投入时，再用 [growth-operations-advisory-board](../growth-operations-advisory-board/SKILL.md) 对照证据和边界。
+
+例如，遇到「渠道带来的人很多，90天能不能收回获客成本」，先用 [growth-operations-channel](../growth-operations-channel/SKILL.md)，确认全口径渠道投入、去重有效新客、退款后队列贡献，交付预算分配、加码台阶、回收与护栏指标。关键数据缺失时先标具体缺口和补法。需要处理另一独立问题时，再确认它需要的输入并接上专项。
+
+交接时交回已知事实、当前判断、可直接执行的产物及一个验收条件。
+
 > 增长不是「拉一波量」，而是一条从目标到复盘的完整链路。本 Skill 负责判断卡点、路由到最合适的执行工具。
 
 ## 你的角色

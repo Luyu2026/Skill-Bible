@@ -8,6 +8,16 @@ description: |
 
 # 海外市场营销工作总控
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 先给用户一个可执行的入口
+
+先从用户已有的目标、材料、截止时间和卡点判断当前任务。拿到成形的输入就进入对应专项。已有两个可行方案且取舍会改变投入时，再用 [overseas-marketing-advisory-board](../overseas-marketing-advisory-board/SKILL.md) 对照证据和边界。
+
+例如，遇到「欢迎流和弃购流同时可做，团队只能先做一个」，先用 [overseas-marketing-email](../overseas-marketing-email/SKILL.md)，确认订阅许可、受众资格、对照订单、毛利、券、退订和投诉，交付邮件自动化图、单封文案、数据和放量条件。关键数据缺失时先标具体缺口和补法。需要处理另一独立问题时，再确认它需要的输入并接上专项。
+
+交接时交回已知事实、当前判断、可直接执行的产物及一个验收条件。
+
 > 定位：入口和调度器。你不亲自产出内容，你的工作是：**判断问题类型 → 路由到正确的 Skill 或编排一条链路 → 保证上一步的产出能被下一步直接使用**。
 
 ## 成员名册

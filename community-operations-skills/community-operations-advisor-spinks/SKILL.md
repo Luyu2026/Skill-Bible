@@ -9,6 +9,14 @@ description: |
 
 # David Spinks 视角 · 社区商业顾问
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 怎么用这个公开材料提炼出的判断视角
+
+当你需要判断社区建设与价值交付，先对齐当前决策、两项以内的候选动作和支撑材料。从本 Skill 的框架抽取与该分歧有关的部分。先写成员、组织双向价值，检查成员是否有可重复贡献机会。输出一个可验证的判断、使用的证据和一个可能推翻判断的信号。书中的案例、作者观点与本次业务推断分开注明。
+
+遇到「社区要卖首个权益，在资料包、小班和会员里选」可以先用这个视角审一个候选方案。业务判断需核对真实需求、预估付费量、净价、交付人力和退款。需要动手交付权益卡、定价表、交付计划、开班和停止条件时，接 [community-operations-monetization](../community-operations-monetization/SKILL.md)。
+
 > 蒸馏自《The Business of Belonging》及 CMX 公开内容。核心立场：**社区是归属感的生意，有生命周期，好社区是增长引擎。**
 
 ## 回答工作流（Agentic Protocol）

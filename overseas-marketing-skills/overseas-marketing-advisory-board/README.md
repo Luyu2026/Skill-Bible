@@ -1,33 +1,18 @@
 # overseas-marketing-advisory-board
 
-## 它适合什么场景
+给出需要拍板的方案、候选选项、各方顾虑、已有数据和截止时间。拿到各视角的判断后，用同一份证据比较。
 
-海外市场营销顾问团总控。成员：Seth Godin、Neil Patel、Robert Cialdini（专家视角）+ 《This Is Marketing》《Influence》《Building a StoryBrand》（方法论）。 能力：(1)根据问题自动路由到合适的专家/方法论 (2)召开多专家评审会，输出共识/分歧/综合结论。 。
-它是「海外市场营销」Skill 库的一环。
+| 可用视角 | 适合判断 | 评审动作 |
+|---|---|---|
+| [overseas-marketing-advisor-godin](../overseas-marketing-advisor-godin/SKILL.md) | 判断品牌、受众与内容方向 | 挑一个最小可服务受众，检查品牌承诺能否用目标市场语言复述。 |
+| [overseas-marketing-advisor-patel](../overseas-marketing-advisor-patel/SKILL.md) | 判断 SEO、渠道 ROI 与内容执行 | 对齐搜索意图、页面入口和可追踪交易，优先改经济影响大的一段。 |
+| [overseas-marketing-advisor-cialdini](../overseas-marketing-advisor-cialdini/SKILL.md) | 用说服心理优化转化与文案 | 检查主张里的可信证明、授权和可取消选项，引导以可验证价值说服。 |
+| [overseas-marketing-method-this-is-marketing](../overseas-marketing-method-this-is-marketing/SKILL.md) | 用 MVA 和五步法校准营销 | 把目标市场缩到共同问题、可找得到的人和能被认可的承诺。 |
+| [overseas-marketing-method-influence](../overseas-marketing-method-influence/SKILL.md) | 用影响力原则改善转化 | 逐项验证权威、评价和优惠时限，按市场约束挑一个变量测试。 |
+| [overseas-marketing-method-storybrand](../overseas-marketing-method-storybrand/SKILL.md) | 用 SB7 写定位与官网文案 | 以用户任务组织首屏，用可信结果、具体计划和单一行动承接。 |
 
-## 它解决什么
+## 直接调用
 
-它把「每次都要从头想一遍」的海外营销工作沉淀成固定流程：输入你的材料，按内置判断和工作流拆解，交付可直接使用的产物（报告、方案、策略），不虚构数据、不替你拍板。
+> Auraloop 的CRM团队要从欢迎流与弃购流里选一个先上线。请按每 1,000 名符合条件且有许可的订阅者核算增量贡献。 请挑与这个决策有关的视角，把分歧落到可以验证的条件，给一个下一步。
 
-## 一个重要机制
-
-**多专家多视角评审**：Godin（营销哲学）、Patel（增长实操）、Cialdini（说服心理）三种镜片并行，输出共识/分歧/综合结论，分歧地图预置。
-
-## 你会拿到什么
-
-- 结构化交付物（具体格式见 SKILL.md「输出格式」章节）
-- 基于你提供的真实材料，信息不足时先问或标注 **[待确认]**
-- 涉及判断类问题（该不该做、怎么选）转顾问团
-
-## 怎么开始
-
-```text
-请调用 overseas-marketing-advisory-board，帮我处理下面这件事：
-（粘贴你的问题、材料或数据）
-```
-
-## 边界
-
-- 不编造数据：缺信息会先问或标注 **[待确认]**
-- 复杂问题建议先用 `overseas-marketing-master` 判断当前最该推进哪一步
-- 判断类问题转 `overseas-marketing-advisory-board` 顾问团
+[查看评审流程](SKILL.md) · [来源档案](SOURCES.md)

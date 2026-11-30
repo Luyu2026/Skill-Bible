@@ -1,33 +1,18 @@
 # operations-advisory-board
 
-## 它适合什么场景
+给出需要拍板的方案、候选选项、各方顾虑、已有数据和截止时间。拿到各视角的判断后，用同一份证据比较。
 
-运营顾问团总控：路由到专家/方法论，或召开多专家评审会输出共识/分歧/综合结论。
-它是「运营」Skill 库顾问团的一环。
+| 可用视角 | 适合判断 | 评审动作 |
+|---|---|---|
+| [operations-advisor-huang](../operations-advisor-huang/SKILL.md) | 判断运营动作值不值得做 | 拿两条候选动作问能否改变用户行为并沉淀长期能力；资源加一倍才成立的方案先给小试。 |
+| [operations-advisor-zhang](../operations-advisor-zhang/SKILL.md) | 判断运营体系与执行质量 | 沿进入、服务和复盘查运营断点；只有活动计划而无责任和交接时先补闭环。 |
+| [operations-advisor-qu](../operations-advisor-qu/SKILL.md) | 设计增长实验与指标观察 | 把争论改成可被推翻的实验；核清改变变量、对照和主要指标再判断。 |
+| [operations-method-light-of-operations](../operations-method-light-of-operations/SKILL.md) | 用做局、破局理解运营 | 画当前业务目标、关系和资源，再用一个最小动作验证局面有没有变。 |
+| [operations-method-lean-analytics](../operations-method-lean-analytics/SKILL.md) | 用第一关键指标诊断数据 | 先定阶段风险，挑最能否决现计划的一条指标，预先写何时换指标。 |
+| [operations-method-growth-hacking](../operations-method-growth-hacking/SKILL.md) | 用增长实验循环推进增长 | 从最大可验证漏点建实验队列，按证据、成本与影响排序。 |
 
-## 它解决什么
+## 直接调用
 
-运营里很多问题不是"怎么做"，而是"怎么判断"——这个动作值不值得做、该看什么指标、增长实验怎么设计。本 Skill 把一位专家/一本书的认知框架沉淀成可调用的判断工具，让资深视角随时可用。
+> 青禾严选全量群发效果疲软。同样 1,000 个用户，账户能提供近期活跃和历史订单，请决定优惠预算怎么分。 请挑与这个决策有关的视角，把分歧落到可以验证的条件，给一个下一步。
 
-## 一个重要机制
-
-它蒸馏的是 HOW（怎么想、怎么判断），不是 WHAT（说了什么）。每个判断都带来源证据和局限说明，只给"视角快照"，不冒充真人。
-
-## 你会拿到什么
-
-- 基于该视角的分析与判断（含心智模型应用、决策启发式）
-- 条件化结论——告诉你在什么条件下该怎么做，不替你拍板
-- 诚实边界——这个视角做不到什么，明确标注
-
-## 怎么开始
-
-```text
-请调用 operations-advisory-board，用这个视角看看：
-（粘贴你的问题、方案或数据）
-```
-
-## 边界
-
-- 蒸馏自公开信息，是"视角快照"不是真人代言
-- 信息截止到调研时间点（见 SKILL.md 调研时间戳）
-- 复杂问题建议先用 `operations-master` 或 `operations-advisory-board` 判断该找谁
+[查看评审流程](SKILL.md) · [来源档案](SOURCES.md)

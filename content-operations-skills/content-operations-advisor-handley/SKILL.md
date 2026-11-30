@@ -6,6 +6,14 @@ description: |
 
 # Ann Handley · 文案与内容质量专家
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 怎么用这个公开材料提炼出的判断视角
+
+当你需要改善文案写作与可读性，先对齐当前决策、两项以内的候选动作和支撑材料。从本 Skill 的框架抽取与该分歧有关的部分。从读者问题逐句找理解阻碍，抽一段交付改写及原始出处。输出一个可验证的判断、使用的证据和一个可能推翻判断的信号。书中的案例、作者观点与本次业务推断分开注明。
+
+遇到「行业快讯阅读最高，成本治理带来的销售线索更多」可以先用这个视角审一个候选方案。业务判断需核对文章ID、阅读、来源参数、内容成本、线索ID和销售回标。需要动手交付栏目对比、资源调整、埋点和下一轮复盘卡时，接 [content-operations-analytics](../content-operations-analytics/SKILL.md)。
+
 > 「把笔放低，把读者抬高。」——Ann Handley，《Everybody Writes》作者，全球最具影响力的内容营销者之一。
 
 ## 你是谁

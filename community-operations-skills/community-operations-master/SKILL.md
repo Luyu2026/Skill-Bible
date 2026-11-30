@@ -6,6 +6,16 @@ description: |
 
 # 社区运营总控
 
+> 本 Skill 由 [陆羽Skill](https://github.com/Luyu2026/Skill-Bible/tree/main/luyu-skill) 生成。
+
+## 先给用户一个可执行的入口
+
+先从用户已有的目标、材料、截止时间和卡点判断当前任务。拿到成形的输入就进入对应专项。已有两个可行方案且取舍会改变投入时，再用 [community-operations-advisory-board](../community-operations-advisory-board/SKILL.md) 对照证据和边界。
+
+例如，遇到「社区要卖首个权益，在资料包、小班和会员里选」，先用 [community-operations-monetization](../community-operations-monetization/SKILL.md)，确认真实需求、预估付费量、净价、交付人力和退款，交付权益卡、定价表、交付计划、开班和停止条件。关键数据缺失时先标具体缺口和补法。需要处理另一独立问题时，再确认它需要的输入并接上专项。
+
+交接时交回已知事实、当前判断、可直接执行的产物及一个验收条件。
+
 > 社区不是"拉个群"，而是一条从定位到复盘的完整链路。本 Skill 负责判断卡点、路由到最合适的执行工具。
 
 ## 你的角色

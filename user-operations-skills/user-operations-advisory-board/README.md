@@ -1,33 +1,18 @@
 # user-operations-advisory-board
 
-## 它适合什么场景
+给出需要拍板的方案、候选选项、各方顾虑、已有数据和截止时间。拿到各视角的判断后，用同一份证据比较。
 
-用户运营顾问团总控。成员：张亮、曲卉、徐志斌（专家视角）+ 《上瘾》《会员经济》《小群效应》（方法论）。 能力：(1)根据问题自动路由到合适的专家/方法论 (2)召开多专家评审会，输出共识/分歧/综合结论。 。
-它是「用户运营」Skill 库的一环。
+| 可用视角 | 适合判断 | 评审动作 |
+|---|---|---|
+| [user-operations-advisor-zhang](../user-operations-advisor-zhang/SKILL.md) | 设计生命周期运营体系 | 把首次价值和关键流失状态连成图，核每层进出条件及执行人。 |
+| [user-operations-advisor-qu](../user-operations-advisor-qu/SKILL.md) | 判断留存提升与实验方向 | 比较同层召回对照与自然回访，关注真实后续使用而非打开数。 |
+| [user-operations-advisor-xu](../user-operations-advisor-xu/SKILL.md) | 设计社群激励与传播 | 记录成员首次回应与角色贡献，奖励优先支持有质量的互动。 |
+| [user-operations-method-hooked](../user-operations-method-hooked/SKILL.md) | 用 Hook 模型设计留存机制 | 标记用户已有触发与有效回馈，观察重复价值和用户是否愿停或退出。 |
+| [user-operations-method-membership](../user-operations-method-membership/SKILL.md) | 用会员经济升级用户关系 | 按可持续的成员收益和交付能力评估续费理由，拆一次性优惠。 |
+| [user-operations-method-small-group](../user-operations-method-small-group/SKILL.md) | 用小群效应设计社群结构 | 给不同成员设计可完成的贡献节点，用回应密度检验分组规模。 |
 
-## 它解决什么
+## 直接调用
 
-它把「每次都要从头想一遍」的用户运营工作沉淀成固定流程：输入你的材料，按内置判断和工作流拆解，交付可直接使用的产物（方案、体系、清单），不虚构数据、不替你拍板。
+> 动吧 Fit 有沉默和流失用户，召回预算上限 12 万元。先用每千人小组试算，比较高价值流失、中度沉默与低价值流失。 请挑与这个决策有关的视角，把分歧落到可以验证的条件，给一个下一步。
 
-## 一个重要机制
-
-**多专家多视角评审**：张亮（生命周期）、曲卉（留存实验）、徐志斌（社群激励）三种镜片并行，输出共识/分歧/综合结论，分歧地图预置。
-
-## 你会拿到什么
-
-- 结构化交付物（具体格式见 SKILL.md「输出格式」章节）
-- 基于你提供的真实材料，信息不足时先问或标注 **[待确认]**
-- 涉及判断类问题（该不该做、怎么选）转顾问团
-
-## 怎么开始
-
-```text
-请调用 user-operations-advisory-board，帮我处理下面这件事：
-（粘贴你的问题、材料或数据）
-```
-
-## 边界
-
-- 不编造数据：缺信息会先问或标注 **[待确认]**
-- 复杂问题建议先用 `user-operations-master` 判断当前最该推进哪一步
-- 判断类问题转 `user-operations-advisory-board` 顾问团
+[查看评审流程](SKILL.md) · [来源档案](SOURCES.md)

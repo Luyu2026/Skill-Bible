@@ -1,25 +1,18 @@
 # Private Domain Operations Advisory Board
 
-> 顾问团总控：评审会+分歧地图
+给出需要拍板的方案、候选选项、各方顾虑、已有数据和截止时间。拿到各视角的判断后，用同一份证据比较。
 
-## 适合什么场景
+| 可用视角 | 适合判断 | 评审动作 |
+|---|---|---|
+| [private-domain-operations-advisor-xu](../private-domain-operations-advisor-xu/SKILL.md) | 判断社群运营方向 | 用首次有效回复和服务能力评估小群，先检验组内互助再扩群。 |
+| [private-domain-operations-advisor-zhang](../private-domain-operations-advisor-zhang/SKILL.md) | 判断生命周期运营体系 | 把入口、首聊、体验、正价与复购状态串起来，查交接和退出条件。 |
+| [private-domain-operations-advisor-qu](../private-domain-operations-advisor-qu/SKILL.md) | 设计留存与复购实验 | 用分层随机试验隔离话术和券效果，主看正价与净贡献。 |
+| [private-domain-operations-method-small-group](../private-domain-operations-method-small-group/SKILL.md) | 用小群效应设计社群 | 按成员需求做小群，同群记录发言及有帮助的回应，频控触达。 |
+| [private-domain-operations-method-membership](../private-domain-operations-method-membership/SKILL.md) | 用会员经济设计关系升级 | 测试权益是否存在持续需求、可兑现容量和复购理由。 |
+| [private-domain-operations-method-private-domain](../private-domain-operations-method-private-domain/SKILL.md) | 搭建私域链路、标签与 SCRM 方法 | 画加好友到复购全链路，标签仅用于可执行动作，核退订和频次。 |
 
-顾问团总控：评审会+分歧地图。
+## 直接调用
 
-## 它解决什么
+> 茉颜要在企微把咨询接成销售。请比较常规跟进、体验装和直接发券，按四周净贡献选择一条。 请挑与这个决策有关的视角，把分歧落到可以验证的条件，给一个下一步。
 
-顾问团总控：评审会+分歧地图，产出可直接使用的文档/方案。
-
-
-## 一个重要机制
-
-评审会模式：社群/会员/增长多视角评审私域方案。
-## 怎么开始
-
-直接说你的需求，我会按 Skill 流程执行。
-
-## 调用模板
-
-```
-顾问团总控：评审会+分歧地图
-```
+[查看评审流程](SKILL.md) · [来源档案](SOURCES.md)
