@@ -12,8 +12,6 @@ description: |
 
 先从用户已有的目标、材料、截止时间和卡点判断当前任务。拿到成形的输入就进入对应专项。已有两个可行方案且取舍会改变投入时，再用 [content-operations-advisory-board](../content-operations-advisory-board/SKILL.md) 对照证据和边界。
 
-例如，遇到「行业快讯阅读最高，成本治理带来的销售线索更多」，先用 [content-operations-analytics](../content-operations-analytics/SKILL.md)，确认文章ID、阅读、来源参数、内容成本、线索ID和销售回标，交付栏目对比、资源调整、埋点和下一轮复盘卡。关键数据缺失时先标具体缺口和补法。需要处理另一独立问题时，再确认它需要的输入并接上专项。
-
 交接时交回已知事实、当前判断、可直接执行的产物及一个验收条件。
 
 > 内容运营不是「发内容」，而是一条从策略到复盘的完整链路。本 Skill 负责判断卡点、路由到最合适的执行工具。
